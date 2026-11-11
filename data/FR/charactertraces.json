@@ -130313,7 +130313,7 @@
 			},
 			"1507004": {
 				"Id": "1507004",
-				"Name": "Rétribution karmique",
+				"Name": "Implacabilité karmique",
 				"NodeType": 2,
 				"NodeTypeText": "Talent",
 				"EffectRaw": "Lorsque la zone est active, après chaque attaque lancée par une cible alliée sur une cible ennemie, applique l'état Lien incandescent à la cible ennemie correspondante et accorde 1 point de charge à Blade Mortenax. Lorsque la charge atteint <unbreak>#1[i]</unbreak> points et que les PV actuels de Blade Mortenax sont supérieurs à 1, consomme <unbreak>#1[i]</unbreak> points de charge pour régénérer <color=#f29e38ff><unbreak>#2[f1]</unbreak></color> points d'énergie et permet à Blade Mortenax d'utiliser sa compétence 1 fois supplémentaire. Cette utilisation supplémentaire de compétence est considérée comme une <u>ATQ de suivi</u>.",
@@ -132510,6 +132510,1752 @@
 			}
 		},
 		"VersionAdded": "4.4"
+	},
+	"1511": {
+		"Id": "1511",
+		"Name": "Aiôn ★ Aha",
+		"Nodes": {
+			"1511001": {
+				"Id": "1511001",
+				"Name": "Astro-cornetto, au boulot !",
+				"NodeType": 2,
+				"NodeTypeText": "ATQ normale",
+				"EffectRaw": "Inflige <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> de <u>comidégâts</u> quantiques à une cible ennemie désignée.",
+				"MaxLevel": 6,
+				"LeveledSkillIds": [
+					"151101"
+				],
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Normal.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.25,
+							1
+						],
+						"Costs": []
+					},
+					"2": {
+						"EffectValues": [
+							0.3,
+							1
+						],
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 4000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 2
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 5
+							}
+						]
+					},
+					"3": {
+						"EffectValues": [
+							0.35,
+							1
+						],
+						"AscensionRequired": 3,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 8000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 2
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 2
+							}
+						]
+					},
+					"4": {
+						"EffectValues": [
+							0.4,
+							1
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 16000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 3
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"5": {
+						"EffectValues": [
+							0.45,
+							1
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 32000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 3
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					},
+					"6": {
+						"EffectValues": [
+							0.5,
+							1
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 120000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 5
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511002": {
+				"Id": "1511002",
+				"Name": "Émanateur signé Aha™",
+				"NodeType": 2,
+				"NodeTypeText": "Compétence",
+				"EffectRaw": "Accorde le rôle d'Émanateur de l'Allégresse à un allié désigné (à l'exception de cette unité), puis lance immédiatement une <u>ATQ de suivi</u> qui inflige <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> de <u>comidégâts</u> quantiques à tous les ennemis. L'état Émanateur de l'Allégresse dure tout le combat jusqu'au choix de la prochaine cible. La cible dans le rôle d'Émanateur de l'Allégresse voit son Allégresse augmenter de <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> et accorde au début de son tour <unbreak>#6[i]</unbreak> point de Souhaissence à Aiôn ★ Aha.",
+				"MaxLevel": 10,
+				"LeveledSkillIds": [
+					"151102"
+				],
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_BP.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.1,
+							0.25,
+							0,
+							0,
+							1,
+							1
+						],
+						"Costs": []
+					},
+					"2": {
+						"EffectValues": [
+							0.11,
+							0.275,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 1,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 2000
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 2
+							}
+						]
+					},
+					"3": {
+						"EffectValues": [
+							0.12,
+							0.3,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 4000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 3
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 5
+							}
+						]
+					},
+					"4": {
+						"EffectValues": [
+							0.13,
+							0.325,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 3,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 8000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 2
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"5": {
+						"EffectValues": [
+							0.14,
+							0.35,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 15000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"6": {
+						"EffectValues": [
+							0.15,
+							0.375,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 24000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 6
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 5
+							}
+						]
+					},
+					"7": {
+						"EffectValues": [
+							0.1625,
+							0.4063,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 32000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 2
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					},
+					"8": {
+						"EffectValues": [
+							0.175,
+							0.4375,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 65000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 4
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 4
+							}
+						]
+					},
+					"9": {
+						"EffectValues": [
+							0.1875,
+							0.4688,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 120000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 6
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					},
+					"10": {
+						"EffectValues": [
+							0.2,
+							0.5,
+							0,
+							0,
+							1,
+							1
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 250000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 12
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					}
+				}
+			},
+			"1511003": {
+				"Id": "1511003",
+				"Name": "Aha ! Que la rigolade soit !",
+				"NodeType": 2,
+				"NodeTypeText": "Ultime",
+				"EffectRaw": "<u>Avance l'action</u> d'<u>Aha</u> de <unbreak>#5[i]%</unbreak>. Aiôn ★ Aha entre dans l'état Facettes de l'Allégresse pendant <unbreak>#6[i]</unbreak> tours. Le nombre de tours de Facettes de l'Allégresse diminue de 1 au début de chaque tour d'Aiôn ★ Aha. Inflige <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> de <u>comidégâts</u> quantiques à tous les ennemis, puis inflige <unbreak>#3[i]</unbreak> instances de DGT. Chaque instance inflige <color=#f29e38ff><unbreak>#4[i]%</unbreak></color> de <u>comidégâts</u> quantiques à un ennemi aléatoire.",
+				"MaxLevel": 10,
+				"LeveledSkillIds": [
+					"151103"
+				],
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Ultra.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							8,
+							1.2,
+							5,
+							0.36,
+							0.2,
+							3
+						],
+						"Costs": []
+					},
+					"2": {
+						"EffectValues": [
+							8,
+							1.28,
+							5,
+							0.384,
+							0.2,
+							3
+						],
+						"AscensionRequired": 1,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 2000
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 2
+							}
+						]
+					},
+					"3": {
+						"EffectValues": [
+							8,
+							1.36,
+							5,
+							0.408,
+							0.2,
+							3
+						],
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 4000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 3
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 5
+							}
+						]
+					},
+					"4": {
+						"EffectValues": [
+							8,
+							1.44,
+							5,
+							0.432,
+							0.2,
+							3
+						],
+						"AscensionRequired": 3,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 8000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 2
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"5": {
+						"EffectValues": [
+							8,
+							1.52,
+							5,
+							0.456,
+							0.2,
+							3
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 15000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"6": {
+						"EffectValues": [
+							8,
+							1.6,
+							5,
+							0.48,
+							0.2,
+							3
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 24000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 6
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 5
+							}
+						]
+					},
+					"7": {
+						"EffectValues": [
+							8,
+							1.7,
+							5,
+							0.51,
+							0.2,
+							3
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 32000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 2
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					},
+					"8": {
+						"EffectValues": [
+							8,
+							1.8,
+							5,
+							0.54,
+							0.2,
+							3
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 65000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 4
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 4
+							}
+						]
+					},
+					"9": {
+						"EffectValues": [
+							8,
+							1.9,
+							5,
+							0.57,
+							0.2,
+							3
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 120000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 6
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					},
+					"10": {
+						"EffectValues": [
+							8,
+							2,
+							5,
+							0.6,
+							0.2,
+							3
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 250000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 12
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					}
+				}
+			},
+			"1511004": {
+				"Id": "1511004",
+				"Name": "Merveille divine",
+				"NodeType": 2,
+				"NodeTypeText": "Talent",
+				"EffectRaw": "L'ultime peut être activé après avoir cumulé <unbreak>#8[i]</unbreak> points de Souhaissence. Une fois la limite de Souhaissence atteinte, elle peut continuer d'affluer jusqu'à <unbreak>#11[i]</unbreak> points. Aiôn ★ Aha gagne <unbreak>#7[i]</unbreak> point de Souhaissence après avoir utilisé une ATQ normale, une compétence ou une comicompétence. La première fois que le <u>Panache</u> des alliés atteint <unbreak>#2[i]</unbreak> points, Aiôn ★ Aha gagne immédiatement <unbreak>#3[i]</unbreak> point de Souhaissence, puis les DGT critiques de tous les alliés augmentent de <color=#f29e38ff><unbreak>#9[i]%</unbreak></color> pendant <unbreak>#10[i]</unbreak> tours. Cet effet peut à nouveau se déclencher après la fin du tour d'<u>Aha</u>.",
+				"MaxLevel": 10,
+				"LeveledSkillIds": [
+					"151104"
+				],
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Passive.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.2,
+							3,
+							10
+						],
+						"Costs": []
+					},
+					"2": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.22,
+							3,
+							10
+						],
+						"AscensionRequired": 1,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 2000
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 2
+							}
+						]
+					},
+					"3": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.24,
+							3,
+							10
+						],
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 4000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 3
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 5
+							}
+						]
+					},
+					"4": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.26,
+							3,
+							10
+						],
+						"AscensionRequired": 3,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 8000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 2
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"5": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.28,
+							3,
+							10
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 15000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"6": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.3,
+							3,
+							10
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 24000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 6
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 5
+							}
+						]
+					},
+					"7": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.325,
+							3,
+							10
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 32000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 2
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					},
+					"8": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.35,
+							3,
+							10
+						],
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 65000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 4
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 4
+							}
+						]
+					},
+					"9": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.375,
+							3,
+							10
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 120000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 6
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					},
+					"10": {
+						"EffectValues": [
+							1,
+							40,
+							1,
+							0,
+							20,
+							8,
+							1,
+							8,
+							0.4,
+							3,
+							10
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 250000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 12
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					}
+				}
+			},
+			"1511007": {
+				"Id": "1511007",
+				"Name": "ABRACADABRA !",
+				"NodeType": 2,
+				"NodeTypeText": "Technique",
+				"EffectRaw": "Après utilisation de la technique, crée une dimension spéciale autour de cette unité pendant <unbreak>#2[i]</unbreak> secondes. Les ennemis à l'intérieur de la dimension spéciale entrent dans l'état Illusion d'optique. Les ennemis dans l'état Illusion d'optique ne peuvent pas détecter les cibles alliées. Après l'entrée en combat, <u>Aha</u> obtient immédiatement 1 <u>tour supplémentaire</u> avec un montant fixe de <unbreak>#1[i]</unbreak> points de <u>Panache</u> comptabilisés. Ce tour ne consomme pas de <u>Panache</u>. Il ne peut exister qu'1 dimension créée par les personnages alliés à la fois.",
+				"MaxLevel": 1,
+				"LeveledSkillIds": [
+					"151107"
+				],
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Maze.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							20,
+							20
+						],
+						"Costs": []
+					}
+				}
+			},
+			"1511101": {
+				"Id": "1511101",
+				"Name": "Tromper les Aiôns",
+				"NodeType": 3,
+				"EffectRaw": "L'<u>ATQ de suivi</u> de la compétence inflige <unbreak>#1[i]%</unbreak> de <u>comidégâts</u> supplémentaires du type correspondant à celui de la cible dans le rôle d'Émanateur de l'Allégresse, et accorde <unbreak>#3[i]</unbreak> point de compétence. Ces <u>comidégâts</u> supplémentaires ne sont pas considérés comme une attaque.",
+				"MaxLevel": 1,
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_SkillTree1.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.2,
+							3,
+							1
+						],
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 5000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 2
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					}
+				}
+			},
+			"1511102": {
+				"Id": "1511102",
+				"Name": "Carnaval tout en fantaisie",
+				"NodeType": 3,
+				"EffectRaw": "Lorsque cette unité reçoit des soins ou un bouclier d'un coéquipier, elle gagne <unbreak>#1[i]</unbreak> point de Souhaissence. Cet effet peut être activé jusqu'à <unbreak>#2[i]</unbreak> fois. Le compteur d'activations se réinitialise après utilisation de l'ultime.",
+				"MaxLevel": 1,
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_SkillTree2.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							1,
+							1
+						],
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 20000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					}
+				}
+			},
+			"1511103": {
+				"Id": "1511103",
+				"Name": "Boîte à tout",
+				"NodeType": 3,
+				"EffectRaw": "Lorsque la VIT d'Aiôn ★ Aha est égale ou supérieure à <unbreak>#1[i]</unbreak>/<unbreak>#2[i]</unbreak>, la stat d'Allégresse augmente de <unbreak>#3[i]%</unbreak>/<unbreak>#4[i]%</unbreak>. Lors de l'entrée en combat, <u>avance son action</u> de <unbreak>#5[i]%</unbreak>.",
+				"MaxLevel": 1,
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_SkillTree3.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							125,
+							150,
+							1.2,
+							1.5,
+							0.3
+						],
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 140000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 8
+							},
+							{
+								"Id": "241",
+								"Name": "Voies de la destinée",
+								"Count": 1
+							},
+							{
+								"Id": "110509",
+								"Name": "Espoir du faux éveillé",
+								"Count": 1
+							}
+						]
+					}
+				}
+			},
+			"1511201": {
+				"Id": "1511201",
+				"Name": "Augmentation des DGT critiques",
+				"NodeType": 1,
+				"EffectRaw": "Les DGT critiques augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalDamageBase",
+				"StatBonusValue": 0.053,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalDamage.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.053
+						],
+						"LevelRequired": 1,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 2000
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511202": {
+				"Id": "1511202",
+				"Name": "Chances de coup critique ↑",
+				"NodeType": 1,
+				"EffectRaw": "Les chances de coup critique augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalChanceBase",
+				"StatBonusValue": 0.027,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalChance.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.027
+						],
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 5000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 2
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 6
+							}
+						]
+					}
+				}
+			},
+			"1511203": {
+				"Id": "1511203",
+				"Name": "Augmentation des DGT critiques",
+				"NodeType": 1,
+				"EffectRaw": "Les DGT critiques augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalDamageBase",
+				"StatBonusValue": 0.053,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalDamage.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.053
+						],
+						"AscensionRequired": 3,
+						"NodeRequired": "1511101",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 10000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511204": {
+				"Id": "1511204",
+				"Name": "VIT ↑",
+				"NodeType": 1,
+				"EffectRaw": "La VIT augmente de <unbreak>#1[i]</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "SpeedDelta",
+				"StatBonusValue": 2,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconSpeed.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							2
+						],
+						"AscensionRequired": 3,
+						"NodeRequired": "1511101",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 10000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511205": {
+				"Id": "1511205",
+				"Name": "Augmentation des DGT critiques",
+				"NodeType": 1,
+				"EffectRaw": "Les DGT critiques augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalDamageBase",
+				"StatBonusValue": 0.08,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalDamage.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.08
+						],
+						"AscensionRequired": 4,
+						"NodeRequired": "1511102",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 18000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					}
+				}
+			},
+			"1511206": {
+				"Id": "1511206",
+				"Name": "Chances de coup critique ↑",
+				"NodeType": 1,
+				"EffectRaw": "Les chances de coup critique augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalChanceBase",
+				"StatBonusValue": 0.04,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalChance.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.04
+						],
+						"AscensionRequired": 5,
+						"NodeRequired": "1511205",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 45000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 3
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511207": {
+				"Id": "1511207",
+				"Name": "Augmentation des DGT critiques",
+				"NodeType": 1,
+				"EffectRaw": "Les DGT critiques augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalDamageBase",
+				"StatBonusValue": 0.08,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalDamage.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.08
+						],
+						"AscensionRequired": 5,
+						"NodeRequired": "1511206",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 45000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 3
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511208": {
+				"Id": "1511208",
+				"Name": "VIT ↑",
+				"NodeType": 1,
+				"EffectRaw": "La VIT augmente de <unbreak>#1[i]</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "SpeedDelta",
+				"StatBonusValue": 3,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconSpeed.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							3
+						],
+						"AscensionRequired": 6,
+						"NodeRequired": "1511103",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 120000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 5
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					}
+				}
+			},
+			"1511209": {
+				"Id": "1511209",
+				"Name": "Chances de coup critique ↑",
+				"NodeType": 1,
+				"EffectRaw": "Les chances de coup critique augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalChanceBase",
+				"StatBonusValue": 0.053,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalChance.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.053
+						],
+						"LevelRequired": 75,
+						"NodeRequired": "1511208",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 160000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 8
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 8
+							}
+						]
+					}
+				}
+			},
+			"1511210": {
+				"Id": "1511210",
+				"Name": "Augmentation des DGT critiques",
+				"NodeType": 1,
+				"EffectRaw": "Les DGT critiques augmentent de <unbreak>#1[f1]%</unbreak>.",
+				"MaxLevel": 1,
+				"StatBonusType": "CriticalDamageBase",
+				"StatBonusValue": 0.107,
+				"ImageIcon": "SpriteOutput/UI/Avatar/Icon/IconCriticalDamage.png",
+				"Levels": {
+					"1": {
+						"EffectValues": [
+							0.107
+						],
+						"LevelRequired": 80,
+						"NodeRequired": "1511209",
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 160000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 8
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 8
+							}
+						]
+					}
+				}
+			},
+			"1511420": {
+				"Id": "1511420",
+				"Name": "",
+				"NodeType": 4,
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Elation.png",
+				"Levels": {
+					"1": {
+						"Costs": []
+					},
+					"2": {
+						"AscensionRequired": 1,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 2000
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 2
+							}
+						]
+					},
+					"3": {
+						"AscensionRequired": 2,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 4000
+							},
+							{
+								"Id": "110261",
+								"Name": "Planches <i>Toudoux</i> dessinées à la main",
+								"Count": 3
+							},
+							{
+								"Id": "116001",
+								"Name": "Cire fantaisiste",
+								"Count": 5
+							}
+						]
+					},
+					"4": {
+						"AscensionRequired": 3,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 8000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 2
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"5": {
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 15000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 4
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 3
+							}
+						]
+					},
+					"6": {
+						"AscensionRequired": 4,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 24000
+							},
+							{
+								"Id": "110262",
+								"Name": "<i>Toudoux</i> : Numéro anniversaire",
+								"Count": 6
+							},
+							{
+								"Id": "116002",
+								"Name": "Plume tissée de rêves",
+								"Count": 5
+							}
+						]
+					},
+					"7": {
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 32000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 2
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 2
+							}
+						]
+					},
+					"8": {
+						"AscensionRequired": 5,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 65000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 4
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 4
+							}
+						]
+					},
+					"9": {
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 120000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 6
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 4
+							}
+						]
+					},
+					"10": {
+						"AscensionRequired": 6,
+						"Costs": [
+							{
+								"Id": "2",
+								"Name": "Crédits",
+								"Count": 250000
+							},
+							{
+								"Id": "110263",
+								"Name": "<i>Toudoux</i> : Édition collector",
+								"Count": 12
+							},
+							{
+								"Id": "116003",
+								"Name": "Pinceau lucide",
+								"Count": 4
+							}
+						]
+					}
+				}
+			},
+			"1511601": {
+				"Id": "1511601",
+				"Name": "",
+				"NodeType": 6,
+				"ImageIcon": "SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Aeon.png",
+				"Levels": {
+					"1": {
+						"Costs": []
+					}
+				}
+			}
+		},
+		"VersionAdded": "4.7"
 	},
 	"1512": {
 		"Id": "1512",
